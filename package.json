@@ -1,0 +1,12 @@
+{
+  "name": "golden-glove",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/serve.mjs 8088",
+    "e2e": "node tools/e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.64.0"
+  }
+}
